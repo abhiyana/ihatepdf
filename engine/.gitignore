@@ -1,0 +1,13 @@
+target/
+pkg/
+**/*.rs.bk
+
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.DS_Store
+
+.DS_Store
+.vscode/
+.idea/
